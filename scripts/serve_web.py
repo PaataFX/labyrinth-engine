@@ -11,6 +11,14 @@ REPOSITORY = Path(__file__).resolve().parent.parent
 
 
 class QuietHandler(SimpleHTTPRequestHandler):
+    def do_GET(self):
+        if self.path in ("", "/", "/index.html"):
+            self.send_response(302)
+            self.send_header("Location", "/web/")
+            self.end_headers()
+            return
+        super().do_GET()
+
     def log_message(self, format, *args):
         print(f"{self.address_string()} - {format % args}")
 
