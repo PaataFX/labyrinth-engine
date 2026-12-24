@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "labyrinth.session_state.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "sector_id", "party_size", "current_room_id", "rooms"],
+  "properties": {
+    "schema": {"const": "labyrinth.session_state.v1"},
+    "sector_id": {"type": "string", "minLength": 1},
+    "party_size": {"type": "integer", "minimum": 1},
+    "current_room_id": {"type": ["string", "null"]},
+    "rooms": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["status", "rear_door_locked", "parallel_doors_locked"],
+        "properties": {
+          "status": {"enum": ["unvisited", "active", "cleared", "fixed", "reset"]},
+          "rear_door_locked": {"type": "boolean"},
+          "parallel_doors_locked": {"type": "boolean"},
+          "entered_through": {"type": ["string", "null"]},
+          "completion_count": {"type": "integer", "minimum": 0}
+        }
+      }
+    }
+  }
+}

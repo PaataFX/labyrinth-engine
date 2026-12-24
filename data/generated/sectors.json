@@ -1,0 +1,504 @@
+{
+  "schema": "labyrinth.sectors.v1",
+  "sectors": [
+    {
+      "id": "sector-0001",
+      "rooms": [
+        {
+          "id": "room-0001-0001",
+          "main_type": "puzzle",
+          "subtypes": [
+            "logic"
+          ],
+          "modifiers": [
+            "safe_environment"
+          ],
+          "door": {
+            "shape": "stone",
+            "symbol": "puzzle",
+            "back_color": "blue",
+            "symbol_brightness": "dim",
+            "other_symbols": [
+              "logic",
+              "safe_environment"
+            ]
+          },
+          "exit_count": 1,
+          "difficulty": "hard",
+          "size": "medium",
+          "visual": {
+            "form": "form-01",
+            "main_symbol": "puzzle",
+            "subtype": "logic",
+            "modifiers": [
+              "safe_environment"
+            ],
+            "size": "medium",
+            "brightness": "dim"
+          },
+          "option": {
+            "id": "room-option-p0732",
+            "category": "puzzle",
+            "subcategory": "logic",
+            "source_text": "„არცერთი მეზობელი“ (Non-Adjacent Matrix)",
+            "normalized_text": "„არცერთი მეზობელი“ (Non-Adjacent Matrix)",
+            "source": {
+              "file": "Room_options.docx",
+              "paragraph_index": 732,
+              "checksum_sha256": "a2439242fbffe4863ea8e64b12b9c16d6255fcece5ca5d9d3bda25d3d1128087"
+            }
+          }
+        },
+        {
+          "id": "room-0001-0002",
+          "main_type": "combat",
+          "subtypes": [
+            "coin"
+          ],
+          "modifiers": [
+            "illusion"
+          ],
+          "door": {
+            "shape": "stone",
+            "symbol": "combat",
+            "back_color": "blue",
+            "symbol_brightness": "flickering",
+            "other_symbols": [
+              "coin",
+              "illusion"
+            ]
+          },
+          "exit_count": 1,
+          "difficulty": "very_hard",
+          "size": "medium",
+          "visual": {
+            "form": "form-06",
+            "main_symbol": "combat",
+            "subtype": "coin",
+            "modifiers": [
+              "illusion"
+            ],
+            "size": "medium",
+            "brightness": "flickering"
+          },
+          "option": {
+            "id": "room-option-p0093",
+            "category": "combat",
+            "subcategory": "coin",
+            "source_text": "1 × Lord of Blades (ERLW, CR 18) ან 1 × Death Tyrant (MM, CR 14) — ალტერნატიული გამოსავალი: საკურთხევლის გამორთვა ან ერთ-ერთი პერსონაჟის „დათმობა“ (ფორმალური პირობა, არა სიკვდილი).",
+            "normalized_text": "1 × Lord of Blades (ERLW, CR 18) ან 1 × Death Tyrant (MM, CR 14) — ალტერნატიული გამოსავალი: საკურთხევლის გამორთვა ან ერთ-ერთი პერსონაჟის „დათმობა“ (ფორმალური პირობა, არა სიკვდილი).",
+            "source": {
+              "file": "Room_options.docx",
+              "paragraph_index": 93,
+              "checksum_sha256": "a2439242fbffe4863ea8e64b12b9c16d6255fcece5ca5d9d3bda25d3d1128087"
+            }
+          }
+        },
+        {
+          "id": "room-0001-0003",
+          "main_type": "rest",
+          "subtypes": [
+            "rest"
+          ],
+          "modifiers": [],
+          "door": {
+            "shape": "stone",
+            "symbol": "rest",
+            "back_color": "green",
+            "symbol_brightness": "dim",
+            "other_symbols": [
+              "rest"
+            ]
+          },
+          "exit_count": 1,
+          "difficulty": "medium",
+          "size": "medium",
+          "visual": {
+            "form": "form-05",
+            "main_symbol": "rest",
+            "subtype": "rest",
+            "modifiers": [],
+            "size": "medium",
+            "brightness": "dim"
+          },
+          "option": {
+            "id": "room-option-p0149",
+            "category": "rest",
+            "subcategory": "rest",
+            "source_text": "რკინის გისოსებით დაცული სადგომი — Short Rest; კარის ჩაკეტვა იცავს Tiny Hut/Rope Trick-ის მსგავს დარღვევებისგან.",
+            "normalized_text": "რკინის გისოსებით დაცული სადგომი — Short Rest; კარის ჩაკეტვა იცავს Tiny Hut/Rope Trick-ის მსგავს დარღვევებისგან.",
+            "source": {
+              "file": "Room_options.docx",
+              "paragraph_index": 149,
+              "checksum_sha256": "a2439242fbffe4863ea8e64b12b9c16d6255fcece5ca5d9d3bda25d3d1128087"
+            }
+          }
+        },
+        {
+          "id": "room-0001-0004",
+          "main_type": "corridor",
+          "subtypes": [],
+          "modifiers": [
+            "safe_environment"
+          ],
+          "door": {
+            "shape": "stone",
+            "symbol": "corridor",
+            "back_color": "blue",
+            "symbol_brightness": "dim",
+            "other_symbols": [
+              "safe_environment"
+            ]
+          },
+          "exit_count": 4,
+          "difficulty": "very_hard",
+          "size": "large",
+          "visual": {
+            "form": "form-05",
+            "main_symbol": "corridor",
+            "subtype": null,
+            "modifiers": [
+              "safe_environment"
+            ],
+            "size": "large",
+            "brightness": "dim"
+          }
+        },
+        {
+          "id": "room-0001-0005",
+          "main_type": "combat",
+          "subtypes": [
+            "duel"
+          ],
+          "modifiers": [],
+          "door": {
+            "shape": "stone",
+            "symbol": "combat",
+            "back_color": "blue",
+            "symbol_brightness": "dim",
+            "other_symbols": [
+              "duel"
+            ]
+          },
+          "exit_count": 0,
+          "difficulty": "easy",
+          "size": "small",
+          "visual": {
+            "form": "form-04",
+            "main_symbol": "combat",
+            "subtype": "duel",
+            "modifiers": [],
+            "size": "small",
+            "brightness": "dim"
+          },
+          "option": {
+            "id": "room-option-p0004",
+            "category": "combat",
+            "subcategory": "duel",
+            "source_text": "1 × Stone Golem (MM, CR 10) — ნელი, ჯავშნიანი კედელი, რომელიც უბრალოდ პირდაპირ მოდის.",
+            "normalized_text": "1 × Stone Golem (MM, CR 10) — ნელი, ჯავშნიანი კედელი, რომელიც უბრალოდ პირდაპირ მოდის.",
+            "source": {
+              "file": "Room_options.docx",
+              "paragraph_index": 4,
+              "checksum_sha256": "a2439242fbffe4863ea8e64b12b9c16d6255fcece5ca5d9d3bda25d3d1128087"
+            }
+          }
+        },
+        {
+          "id": "room-0001-0006",
+          "main_type": "corridor",
+          "subtypes": [],
+          "modifiers": [],
+          "door": {
+            "shape": "stone",
+            "symbol": "corridor",
+            "back_color": "blue",
+            "symbol_brightness": "dim",
+            "other_symbols": []
+          },
+          "exit_count": 4,
+          "difficulty": "very_hard",
+          "size": "medium",
+          "visual": {
+            "form": "form-05",
+            "main_symbol": "corridor",
+            "subtype": null,
+            "modifiers": [],
+            "size": "medium",
+            "brightness": "dim"
+          }
+        },
+        {
+          "id": "room-0001-0007",
+          "main_type": "puzzle",
+          "subtypes": [
+            "logic"
+          ],
+          "modifiers": [],
+          "door": {
+            "shape": "stone",
+            "symbol": "puzzle",
+            "back_color": "blue",
+            "symbol_brightness": "dim",
+            "other_symbols": [
+              "logic"
+            ]
+          },
+          "exit_count": 1,
+          "difficulty": "medium",
+          "size": "large",
+          "visual": {
+            "form": "form-03",
+            "main_symbol": "puzzle",
+            "subtype": "logic",
+            "modifiers": [],
+            "size": "large",
+            "brightness": "dim"
+          },
+          "option": {
+            "id": "room-option-p0750",
+            "category": "puzzle",
+            "subcategory": "logic",
+            "source_text": "რიცხვების ჯამის ჭრილები (Kakuro / Sum Strips)",
+            "normalized_text": "რიცხვების ჯამის ჭრილები (Kakuro / Sum Strips)",
+            "source": {
+              "file": "Room_options.docx",
+              "paragraph_index": 750,
+              "checksum_sha256": "a2439242fbffe4863ea8e64b12b9c16d6255fcece5ca5d9d3bda25d3d1128087"
+            }
+          }
+        },
+        {
+          "id": "room-0001-0008",
+          "main_type": "corridor",
+          "subtypes": [],
+          "modifiers": [],
+          "door": {
+            "shape": "stone",
+            "symbol": "corridor",
+            "back_color": "blue",
+            "symbol_brightness": "dim",
+            "other_symbols": []
+          },
+          "exit_count": 4,
+          "difficulty": "hard",
+          "size": "medium",
+          "visual": {
+            "form": "form-03",
+            "main_symbol": "corridor",
+            "subtype": null,
+            "modifiers": [],
+            "size": "medium",
+            "brightness": "dim"
+          }
+        },
+        {
+          "id": "room-0001-0009",
+          "main_type": "combat",
+          "subtypes": [
+            "coin"
+          ],
+          "modifiers": [
+            "illusion"
+          ],
+          "door": {
+            "shape": "stone",
+            "symbol": "combat",
+            "back_color": "blue",
+            "symbol_brightness": "dim",
+            "other_symbols": [
+              "coin",
+              "illusion"
+            ]
+          },
+          "exit_count": 1,
+          "difficulty": "very_hard",
+          "size": "small",
+          "visual": {
+            "form": "form-04",
+            "main_symbol": "combat",
+            "subtype": "coin",
+            "modifiers": [
+              "illusion"
+            ],
+            "size": "small",
+            "brightness": "dim"
+          },
+          "option": {
+            "id": "room-option-p0091",
+            "category": "combat",
+            "subcategory": "coin",
+            "source_text": "1 × Empyrean (MM, CR 23 — მხოლოდ როლპლეი/გარიგების ფაზაში, არა პირდაპირ HP-ს ჩამოსაგდებად) — უზარმაზარი ფასი/ფიცი სრული გასასვლელის სანაცვლოდ.",
+            "normalized_text": "1 × Empyrean (MM, CR 23 — მხოლოდ როლპლეი/გარიგების ფაზაში, არა პირდაპირ HP-ს ჩამოსაგდებად) — უზარმაზარი ფასი/ფიცი სრული გასასვლელის სანაცვლოდ.",
+            "source": {
+              "file": "Room_options.docx",
+              "paragraph_index": 91,
+              "checksum_sha256": "a2439242fbffe4863ea8e64b12b9c16d6255fcece5ca5d9d3bda25d3d1128087"
+            }
+          }
+        },
+        {
+          "id": "room-0001-0010",
+          "main_type": "corridor",
+          "subtypes": [],
+          "modifiers": [],
+          "door": {
+            "shape": "stone",
+            "symbol": "corridor",
+            "back_color": "blue",
+            "symbol_brightness": "dim",
+            "other_symbols": []
+          },
+          "exit_count": 4,
+          "difficulty": "easy",
+          "size": "medium",
+          "visual": {
+            "form": "form-04",
+            "main_symbol": "corridor",
+            "subtype": null,
+            "modifiers": [],
+            "size": "medium",
+            "brightness": "dim"
+          }
+        },
+        {
+          "id": "room-0001-0011",
+          "main_type": "puzzle",
+          "subtypes": [
+            "code_recognition"
+          ],
+          "modifiers": [],
+          "door": {
+            "shape": "stone",
+            "symbol": "puzzle",
+            "back_color": "green",
+            "symbol_brightness": "dim",
+            "other_symbols": [
+              "code_recognition"
+            ]
+          },
+          "exit_count": 1,
+          "difficulty": "easy",
+          "size": "small",
+          "visual": {
+            "form": "form-06",
+            "main_symbol": "puzzle",
+            "subtype": "code_recognition",
+            "modifiers": [],
+            "size": "small",
+            "brightness": "dim"
+          },
+          "option": {
+            "id": "room-option-p0824",
+            "category": "puzzle",
+            "subcategory": "code_recognition",
+            "source_text": "„სარკისებრი“ პინ-კოდი (Palindrome / Symmetry Lock)",
+            "normalized_text": "„სარკისებრი“ პინ-კოდი (Palindrome / Symmetry Lock)",
+            "source": {
+              "file": "Room_options.docx",
+              "paragraph_index": 824,
+              "checksum_sha256": "a2439242fbffe4863ea8e64b12b9c16d6255fcece5ca5d9d3bda25d3d1128087"
+            }
+          }
+        },
+        {
+          "id": "room-0001-0012",
+          "main_type": "combat",
+          "subtypes": [
+            "coin"
+          ],
+          "modifiers": [],
+          "door": {
+            "shape": "stone",
+            "symbol": "combat",
+            "back_color": "blue",
+            "symbol_brightness": "dim",
+            "other_symbols": [
+              "coin"
+            ]
+          },
+          "exit_count": 0,
+          "difficulty": "medium",
+          "size": "large",
+          "visual": {
+            "form": "form-05",
+            "main_symbol": "combat",
+            "subtype": "coin",
+            "modifiers": [],
+            "size": "large",
+            "brightness": "dim"
+          },
+          "option": {
+            "id": "room-option-p0084",
+            "category": "combat",
+            "subcategory": "coin",
+            "source_text": "1 × Green Hag (MM, CR 3) + 1 × Sea Hag (MM, CR 2) — გაცვლა: „სახელი/მოგონება“ ან ლაბირინთის დროებითი მარშრუტი.",
+            "normalized_text": "1 × Green Hag (MM, CR 3) + 1 × Sea Hag (MM, CR 2) — გაცვლა: „სახელი/მოგონება“ ან ლაბირინთის დროებითი მარშრუტი.",
+            "source": {
+              "file": "Room_options.docx",
+              "paragraph_index": 84,
+              "checksum_sha256": "a2439242fbffe4863ea8e64b12b9c16d6255fcece5ca5d9d3bda25d3d1128087"
+            }
+          }
+        }
+      ],
+      "edges": [
+        {
+          "from": "room-0001-0004",
+          "to": "room-0001-0006",
+          "bidirectional": true
+        },
+        {
+          "from": "room-0001-0004",
+          "to": "room-0001-0008",
+          "bidirectional": true
+        },
+        {
+          "from": "room-0001-0004",
+          "to": "room-0001-0010",
+          "bidirectional": true
+        },
+        {
+          "from": "room-0001-0004",
+          "to": "room-0001-0002",
+          "bidirectional": true
+        },
+        {
+          "from": "room-0001-0008",
+          "to": "room-0001-0010",
+          "bidirectional": true
+        },
+        {
+          "from": "room-0001-0008",
+          "to": "room-0001-0006",
+          "bidirectional": true
+        },
+        {
+          "from": "room-0001-0008",
+          "to": "room-0001-0003",
+          "bidirectional": true
+        },
+        {
+          "from": "room-0001-0006",
+          "to": "room-0001-0010",
+          "bidirectional": true
+        },
+        {
+          "from": "room-0001-0006",
+          "to": "room-0001-0007",
+          "bidirectional": true
+        },
+        {
+          "from": "room-0001-0010",
+          "to": "room-0001-0009",
+          "bidirectional": true
+        },
+        {
+          "from": "room-0001-0011",
+          "to": "room-0001-0001",
+          "bidirectional": true
+        }
+      ]
+    }
+  ]
+}

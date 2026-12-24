@@ -1,0 +1,394 @@
+{
+  "id": "sector-0002",
+  "rooms": [
+    {
+      "id": "room-0002-0001",
+      "main_type": "puzzle",
+      "subtypes": [
+        "code_recognition"
+      ],
+      "modifiers": [],
+      "door": {
+        "shape": "stone",
+        "symbol": "puzzle",
+        "back_color": "blue",
+        "symbol_brightness": "dim",
+        "other_symbols": [
+          "code_recognition"
+        ]
+      },
+      "exit_count": 0,
+      "difficulty": "easy",
+      "size": "medium"
+    },
+    {
+      "id": "room-0002-0002",
+      "main_type": "combat",
+      "subtypes": [
+        "waves"
+      ],
+      "modifiers": [
+        "tick_tock"
+      ],
+      "door": {
+        "shape": "stone",
+        "symbol": "combat",
+        "back_color": "blue",
+        "symbol_brightness": "dim",
+        "other_symbols": [
+          "waves",
+          "tick_tock"
+        ]
+      },
+      "exit_count": 1,
+      "difficulty": "medium",
+      "size": "medium",
+      "option": {
+        "id": "room-option-p0062",
+        "category": "combat",
+        "subcategory": "waves",
+        "source_text": "5 × Duergar Hammerer (MToF/MPMM, CR 2) + 5 × Duergar Mind Master (MToF/MPMM, CR 2) — ორმაგი სარქველიდან გამოსვლა, სანამ ენლარჯ-რუნა აქტიურია.",
+        "normalized_text": "5 × Duergar Hammerer (MToF/MPMM, CR 2) + 5 × Duergar Mind Master (MToF/MPMM, CR 2) — ორმაგი სარქველიდან გამოსვლა, სანამ ენლარჯ-რუნა აქტიურია.",
+        "source": {
+          "file": "Room_options.docx",
+          "paragraph_index": 62,
+          "checksum_sha256": "a2439242fbffe4863ea8e64b12b9c16d6255fcece5ca5d9d3bda25d3d1128087"
+        }
+      }
+    },
+    {
+      "id": "room-0002-0003",
+      "main_type": "puzzle",
+      "subtypes": [
+        "code_recognition"
+      ],
+      "modifiers": [
+        "minor_hazard"
+      ],
+      "door": {
+        "shape": "stone",
+        "symbol": "puzzle",
+        "back_color": "blue",
+        "symbol_brightness": "dim",
+        "other_symbols": [
+          "code_recognition",
+          "minor_hazard"
+        ]
+      },
+      "exit_count": 0,
+      "difficulty": "easy",
+      "size": "medium"
+    },
+    {
+      "id": "room-0002-0004",
+      "main_type": "rest",
+      "subtypes": [
+        "food_and_drink"
+      ],
+      "modifiers": [],
+      "door": {
+        "shape": "stone",
+        "symbol": "rest",
+        "back_color": "green",
+        "symbol_brightness": "dim",
+        "other_symbols": [
+          "food_and_drink"
+        ]
+      },
+      "exit_count": 2,
+      "difficulty": "medium",
+      "size": "large",
+      "option": {
+        "id": "room-option-p0126",
+        "category": "rest",
+        "subcategory": "food_and_drink",
+        "source_text": "მჟავე კენკრის ნაყენი — ამცირებს Poisoned მდგომარეობის ხანგრძლივობას (შემდეგი save advantage-ით).",
+        "normalized_text": "მჟავე კენკრის ნაყენი — ამცირებს Poisoned მდგომარეობის ხანგრძლივობას (შემდეგი save advantage-ით).",
+        "source": {
+          "file": "Room_options.docx",
+          "paragraph_index": 126,
+          "checksum_sha256": "a2439242fbffe4863ea8e64b12b9c16d6255fcece5ca5d9d3bda25d3d1128087"
+        }
+      }
+    },
+    {
+      "id": "room-0002-0005",
+      "main_type": "corridor",
+      "subtypes": [],
+      "modifiers": [],
+      "door": {
+        "shape": "stone",
+        "symbol": "corridor",
+        "back_color": "blue",
+        "symbol_brightness": "dim",
+        "other_symbols": []
+      },
+      "exit_count": 3,
+      "difficulty": "medium",
+      "size": "medium",
+      "option": {
+        "id": "room-option-p0056",
+        "category": "combat",
+        "subcategory": "waves",
+        "source_text": "8 × Specter (MM, CR 1) + 1 × Poltergeist (MM, CR 2) — ოთახში „მოჩვენებათა კვამლი“ ყოველ რაუნდში ახალ სპექტრს აგენერირებს.",
+        "normalized_text": "8 × Specter (MM, CR 1) + 1 × Poltergeist (MM, CR 2) — ოთახში „მოჩვენებათა კვამლი“ ყოველ რაუნდში ახალ სპექტრს აგენერირებს.",
+        "source": {
+          "file": "Room_options.docx",
+          "paragraph_index": 56,
+          "checksum_sha256": "a2439242fbffe4863ea8e64b12b9c16d6255fcece5ca5d9d3bda25d3d1128087"
+        }
+      }
+    },
+    {
+      "id": "room-0002-0006",
+      "main_type": "combat",
+      "subtypes": [
+        "ambush"
+      ],
+      "modifiers": [],
+      "door": {
+        "shape": "stone",
+        "symbol": "combat",
+        "back_color": "blue",
+        "symbol_brightness": "dim",
+        "other_symbols": [
+          "ambush"
+        ]
+      },
+      "exit_count": 2,
+      "difficulty": "easy",
+      "size": "medium",
+      "option": {
+        "id": "room-option-p0030",
+        "category": "combat",
+        "subcategory": "ambush",
+        "source_text": "2 × Assassin (MM, CR 8) — კედლების კუთხეებში ან ჭერში დამალულები; იწყებენ მოულოდნელი (Surprise) კრიტიკული შეტევებით.",
+        "normalized_text": "2 × Assassin (MM, CR 8) — კედლების კუთხეებში ან ჭერში დამალულები; იწყებენ მოულოდნელი (Surprise) კრიტიკული შეტევებით.",
+        "source": {
+          "file": "Room_options.docx",
+          "paragraph_index": 30,
+          "checksum_sha256": "a2439242fbffe4863ea8e64b12b9c16d6255fcece5ca5d9d3bda25d3d1128087"
+        }
+      }
+    },
+    {
+      "id": "room-0002-0007",
+      "main_type": "rest",
+      "subtypes": [
+        "library"
+      ],
+      "modifiers": [],
+      "door": {
+        "shape": "stone",
+        "symbol": "rest",
+        "back_color": "green",
+        "symbol_brightness": "dim",
+        "other_symbols": [
+          "library"
+        ]
+      },
+      "exit_count": 1,
+      "difficulty": "medium",
+      "size": "large",
+      "option": {
+        "id": "room-option-p0261",
+        "category": "rest",
+        "subcategory": "library",
+        "source_text": "„ცარიელი წიგნი“ — გვერდები სუფთაა, მაგრამ Detect Magic აჩვენებს, რომ ის იწერს იმას, რასაც ოთახში იტყვიან.",
+        "normalized_text": "„ცარიელი წიგნი“ — გვერდები სუფთაა, მაგრამ Detect Magic აჩვენებს, რომ ის იწერს იმას, რასაც ოთახში იტყვიან.",
+        "source": {
+          "file": "Room_options.docx",
+          "paragraph_index": 261,
+          "checksum_sha256": "a2439242fbffe4863ea8e64b12b9c16d6255fcece5ca5d9d3bda25d3d1128087"
+        }
+      }
+    },
+    {
+      "id": "room-0002-0008",
+      "main_type": "puzzle",
+      "subtypes": [
+        "mechanism"
+      ],
+      "modifiers": [
+        "illusion"
+      ],
+      "door": {
+        "shape": "stone",
+        "symbol": "puzzle",
+        "back_color": "blue",
+        "symbol_brightness": "dim",
+        "other_symbols": [
+          "mechanism",
+          "illusion"
+        ]
+      },
+      "exit_count": 1,
+      "difficulty": "medium",
+      "size": "medium"
+    },
+    {
+      "id": "room-0002-0009",
+      "main_type": "corridor",
+      "subtypes": [],
+      "modifiers": [
+        "npc"
+      ],
+      "door": {
+        "shape": "stone",
+        "symbol": "corridor",
+        "back_color": "blue",
+        "symbol_brightness": "dim",
+        "other_symbols": [
+          "npc"
+        ]
+      },
+      "exit_count": 3,
+      "difficulty": "easy",
+      "size": "small",
+      "option": {
+        "id": "room-option-p0405",
+        "category": "environment",
+        "subcategory": "overhead_entry",
+        "source_text": "ჭერში გახსნილი პორტალი — ზღურბლის გადაკვეთის შემდეგ იხსნება ვერტიკალური არხი (არ „ითრევს“ კარის გაღებისას).",
+        "normalized_text": "ჭერში გახსნილი პორტალი — ზღურბლის გადაკვეთის შემდეგ იხსნება ვერტიკალური არხი (არ „ითრევს“ კარის გაღებისას).",
+        "source": {
+          "file": "Room_options.docx",
+          "paragraph_index": 405,
+          "checksum_sha256": "a2439242fbffe4863ea8e64b12b9c16d6255fcece5ca5d9d3bda25d3d1128087"
+        }
+      }
+    },
+    {
+      "id": "room-0002-0010",
+      "main_type": "rest",
+      "subtypes": [
+        "healing"
+      ],
+      "modifiers": [
+        "safe_environment"
+      ],
+      "door": {
+        "shape": "stone",
+        "symbol": "rest",
+        "back_color": "green",
+        "symbol_brightness": "dim",
+        "other_symbols": [
+          "healing",
+          "safe_environment"
+        ]
+      },
+      "exit_count": 1,
+      "difficulty": "hard",
+      "size": "medium",
+      "option": {
+        "id": "room-option-p0184",
+        "category": "rest",
+        "subcategory": "healing",
+        "source_text": "„მეორე შანსის“ ფიალა — აუქმებს 1 Death saving throw ჩაფლავებას ან Revivify-ის ეფექტი (თუ პირობა შესრულდა).",
+        "normalized_text": "„მეორე შანსის“ ფიალა — აუქმებს 1 Death saving throw ჩაფლავებას ან Revivify-ის ეფექტი (თუ პირობა შესრულდა).",
+        "source": {
+          "file": "Room_options.docx",
+          "paragraph_index": 184,
+          "checksum_sha256": "a2439242fbffe4863ea8e64b12b9c16d6255fcece5ca5d9d3bda25d3d1128087"
+        }
+      }
+    },
+    {
+      "id": "room-0002-0011",
+      "main_type": "combat",
+      "subtypes": [
+        "ambush"
+      ],
+      "modifiers": [],
+      "door": {
+        "shape": "stone",
+        "symbol": "combat",
+        "back_color": "blue",
+        "symbol_brightness": "dim",
+        "other_symbols": [
+          "ambush"
+        ]
+      },
+      "exit_count": 1,
+      "difficulty": "hard",
+      "size": "medium",
+      "option": {
+        "id": "room-option-p0043",
+        "category": "combat",
+        "subcategory": "ambush",
+        "source_text": "1 × Aboleth (MM, CR 10) + 2 × Chuul (MM, CR 4) — ტელეპათიური ჩასაფრება წყლის/ბინდის სიღრმიდან და გონების კონტროლი.",
+        "normalized_text": "1 × Aboleth (MM, CR 10) + 2 × Chuul (MM, CR 4) — ტელეპათიური ჩასაფრება წყლის/ბინდის სიღრმიდან და გონების კონტროლი.",
+        "source": {
+          "file": "Room_options.docx",
+          "paragraph_index": 43,
+          "checksum_sha256": "a2439242fbffe4863ea8e64b12b9c16d6255fcece5ca5d9d3bda25d3d1128087"
+        }
+      }
+    },
+    {
+      "id": "room-0002-0012",
+      "main_type": "puzzle",
+      "subtypes": [
+        "code_recognition"
+      ],
+      "modifiers": [
+        "deal"
+      ],
+      "door": {
+        "shape": "stone",
+        "symbol": "puzzle",
+        "back_color": "green",
+        "symbol_brightness": "dim",
+        "other_symbols": [
+          "code_recognition",
+          "deal"
+        ]
+      },
+      "exit_count": 1,
+      "difficulty": "hard",
+      "size": "medium"
+    }
+  ],
+  "edges": [
+    {
+      "from": "room-0002-0005",
+      "to": "room-0002-0009",
+      "bidirectional": true
+    },
+    {
+      "from": "room-0002-0005",
+      "to": "room-0002-0006",
+      "bidirectional": true
+    },
+    {
+      "from": "room-0002-0005",
+      "to": "room-0002-0004",
+      "bidirectional": true
+    },
+    {
+      "from": "room-0002-0009",
+      "to": "room-0002-0012",
+      "bidirectional": true
+    },
+    {
+      "from": "room-0002-0009",
+      "to": "room-0002-0007",
+      "bidirectional": true
+    },
+    {
+      "from": "room-0002-0010",
+      "to": "room-0002-0011",
+      "bidirectional": true
+    },
+    {
+      "from": "room-0002-0006",
+      "to": "room-0002-0008",
+      "bidirectional": true
+    },
+    {
+      "from": "room-0002-0002",
+      "to": "room-0002-0004",
+      "bidirectional": true
+    }
+  ]
+}

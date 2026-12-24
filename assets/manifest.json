@@ -1,0 +1,248 @@
+{
+  "schema": "labyrinth.visual_assets.v1",
+  "background": {
+    "transparent": true
+  },
+  "brightness": {
+    "dim": {
+      "brightness": 0.35,
+      "opacity": 0.7
+    },
+    "full": {
+      "brightness": 1.0,
+      "opacity": 1.0
+    },
+    "flickering": {
+      "brightness": 0.75,
+      "opacity": 0.85
+    }
+  },
+  "forms": [
+    {
+      "id": "form-01",
+      "name": "Circle",
+      "file": "svg/forms/form-01.svg"
+    },
+    {
+      "id": "form-02",
+      "name": "Square",
+      "file": "svg/forms/form-02.svg"
+    },
+    {
+      "id": "form-03",
+      "name": "Hexagon",
+      "file": "svg/forms/form-03.svg"
+    },
+    {
+      "id": "form-04",
+      "name": "Diamond",
+      "file": "svg/forms/form-04.svg"
+    },
+    {
+      "id": "form-05",
+      "name": "Arch",
+      "file": "svg/forms/form-05.svg"
+    },
+    {
+      "id": "form-06",
+      "name": "Shield",
+      "file": "svg/forms/form-06.svg"
+    }
+  ],
+  "main_symbols": [
+    {
+      "id": "puzzle",
+      "name": "Puzzle",
+      "file": "svg/main-symbols/puzzle.svg"
+    },
+    {
+      "id": "combat",
+      "name": "Combat",
+      "file": "svg/main-symbols/combat.svg"
+    },
+    {
+      "id": "rest",
+      "name": "Rest",
+      "file": "svg/main-symbols/rest.svg"
+    },
+    {
+      "id": "corridor",
+      "name": "Corridor",
+      "file": "svg/main-symbols/corridor.svg"
+    },
+    {
+      "id": "exit",
+      "name": "Exit",
+      "file": "svg/main-symbols/exit.svg"
+    }
+  ],
+  "subtypes": [
+    {
+      "id": "mechanism",
+      "name": "Mechanism",
+      "file": "svg/subtypes/mechanism.svg"
+    },
+    {
+      "id": "logic",
+      "name": "Logic",
+      "file": "svg/subtypes/logic.svg"
+    },
+    {
+      "id": "code_recognition",
+      "name": "Code Recognition",
+      "file": "svg/subtypes/code_recognition.svg"
+    },
+    {
+      "id": "complex_puzzle",
+      "name": "Complex Puzzle",
+      "file": "svg/subtypes/complex_puzzle.svg"
+    },
+    {
+      "id": "duel",
+      "name": "Duel",
+      "file": "svg/subtypes/duel.svg"
+    },
+    {
+      "id": "ambush",
+      "name": "Ambush",
+      "file": "svg/subtypes/ambush.svg"
+    },
+    {
+      "id": "waves",
+      "name": "Waves",
+      "file": "svg/subtypes/waves.svg"
+    },
+    {
+      "id": "coin",
+      "name": "Coin",
+      "file": "svg/subtypes/coin.svg"
+    },
+    {
+      "id": "boss",
+      "name": "Boss",
+      "file": "svg/subtypes/boss.svg"
+    },
+    {
+      "id": "food_and_drink",
+      "name": "Food and Drink",
+      "file": "svg/subtypes/food_and_drink.svg"
+    },
+    {
+      "id": "rest",
+      "name": "Rest",
+      "file": "svg/subtypes/rest.svg"
+    },
+    {
+      "id": "healing",
+      "name": "Healing",
+      "file": "svg/subtypes/healing.svg"
+    },
+    {
+      "id": "preparation",
+      "name": "Preparation",
+      "file": "svg/subtypes/preparation.svg"
+    },
+    {
+      "id": "treasure",
+      "name": "Treasure",
+      "file": "svg/subtypes/treasure.svg"
+    },
+    {
+      "id": "library",
+      "name": "Library",
+      "file": "svg/subtypes/library.svg"
+    }
+  ],
+  "modifiers": [
+    {
+      "id": "npc",
+      "name": "NPC",
+      "file": "svg/modifiers/npc.svg"
+    },
+    {
+      "id": "illusion",
+      "name": "Illusion",
+      "file": "svg/modifiers/illusion.svg"
+    },
+    {
+      "id": "deal",
+      "name": "Deal",
+      "file": "svg/modifiers/deal.svg"
+    },
+    {
+      "id": "safe_environment",
+      "name": "Safe Environment",
+      "file": "svg/modifiers/safe_environment.svg"
+    },
+    {
+      "id": "minor_hazard",
+      "name": "Minor Hazard",
+      "file": "svg/modifiers/minor_hazard.svg"
+    },
+    {
+      "id": "dangerous_environment",
+      "name": "Dangerous Environment",
+      "file": "svg/modifiers/dangerous_environment.svg"
+    },
+    {
+      "id": "overhead_entry",
+      "name": "Overhead Entry",
+      "file": "svg/modifiers/overhead_entry.svg"
+    },
+    {
+      "id": "liquid",
+      "name": "Liquid",
+      "file": "svg/modifiers/liquid.svg"
+    },
+    {
+      "id": "tiers",
+      "name": "Tiers",
+      "file": "svg/modifiers/tiers.svg"
+    },
+    {
+      "id": "restricted_space",
+      "name": "Restricted Space",
+      "file": "svg/modifiers/restricted_space.svg"
+    },
+    {
+      "id": "anomaly",
+      "name": "Anomaly",
+      "file": "svg/modifiers/anomaly.svg"
+    },
+    {
+      "id": "tick_tock",
+      "name": "Tick Tock",
+      "file": "svg/modifiers/tick_tock.svg"
+    },
+    {
+      "id": "hidden_trigger",
+      "name": "Hidden Trigger",
+      "file": "svg/modifiers/hidden_trigger.svg"
+    },
+    {
+      "id": "bait",
+      "name": "Bait",
+      "file": "svg/modifiers/bait.svg"
+    },
+    {
+      "id": "party_split",
+      "name": "Party Split",
+      "file": "svg/modifiers/party_split.svg"
+    },
+    {
+      "id": "small",
+      "name": "Small",
+      "file": "svg/modifiers/small.svg"
+    },
+    {
+      "id": "medium",
+      "name": "Medium",
+      "file": "svg/modifiers/medium.svg"
+    },
+    {
+      "id": "large",
+      "name": "Large",
+      "file": "svg/modifiers/large.svg"
+    }
+  ]
+}

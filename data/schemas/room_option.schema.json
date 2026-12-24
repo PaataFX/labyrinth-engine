@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "labyrinth.room_option.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "category", "subcategory", "difficulty", "source", "source_text"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^room-option-p[0-9]{4}$"},
+    "category": {"type": ["string", "null"]},
+    "subcategory": {"type": ["string", "null"]},
+    "difficulty": {"type": ["string", "null"], "enum": ["easy", "medium", "hard", "very_hard", null]},
+    "source_text": {"type": "string", "minLength": 1},
+    "normalized_text": {"type": "string", "minLength": 1},
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file", "paragraph_index", "checksum_sha256"],
+      "properties": {
+        "file": {"const": "Room_options.docx"},
+        "paragraph_index": {"type": "integer", "minimum": 1},
+        "checksum_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      }
+    }
+  }
+}

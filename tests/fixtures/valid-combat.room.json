@@ -1,0 +1,15 @@
+{
+  "id": "room-combat-001",
+  "main_type": "combat",
+  "subtypes": ["duel"],
+  "modifiers": ["deal", "restricted_space"],
+  "size": "small",
+  "exit_count": 1,
+  "door": {
+    "shape": "iron",
+    "symbol": "combat",
+    "back_color": "blue",
+    "symbol_brightness": "full",
+    "other_symbols": ["duel", "deal", "restricted_space"]
+  }
+}

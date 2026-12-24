@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "labyrinth.room.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "main_type", "door"],
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "main_type": {"type": "string"},
+    "subtypes": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "modifiers": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "size": {"type": "string", "enum": ["small", "medium", "large"]},
+    "visual": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["form", "main_symbol", "subtype", "modifiers", "size", "brightness"],
+      "properties": {
+        "form": {"type": "string", "pattern": "^form-[0-9]{2}$"},
+        "main_symbol": {"type": "string"},
+        "subtype": {"type": ["string", "null"]},
+        "modifiers": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "size": {"type": ["string", "null"], "enum": ["small", "medium", "large", null]},
+        "brightness": {"type": "string", "enum": ["dim", "full", "flickering"]}
+      }
+    },
+    "door": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["shape", "symbol", "back_color", "symbol_brightness", "other_symbols"],
+      "properties": {
+        "shape": {"type": "string"},
+        "symbol": {"type": "string"},
+        "back_color": {"type": "string", "enum": ["blue", "green", "red"]},
+        "symbol_brightness": {"type": "string", "enum": ["dim", "full", "flickering"]},
+        "other_symbols": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "exit_count": {"type": "integer", "minimum": 0},
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "file": {"type": "string"},
+        "paragraph_index": {"type": "integer", "minimum": 1},
+        "checksum_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      }
+    }
+  }
+}

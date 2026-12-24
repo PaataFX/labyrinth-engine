@@ -1,0 +1,242 @@
+{
+  "main_types": {
+    "თავსატეხი": {
+      "id": "puzzle",
+      "source_name": "თავსატეხი"
+    },
+    "ბრძოლა": {
+      "id": "combat",
+      "source_name": "ბრძოლა"
+    },
+    "ხსნა": {
+      "id": "rest",
+      "source_name": "ხსნა"
+    },
+    "კორიდორი": {
+      "id": "corridor",
+      "source_name": "კორიდორი"
+    },
+    "გასასვლელი": {
+      "id": "exit",
+      "source_name": "გასასვლელი"
+    }
+  },
+  "puzzle_subtypes": {
+    "მექანიზმი": {
+      "id": "mechanism",
+      "source_name": "მექანიზმი"
+    },
+    "ლოგიკა": {
+      "id": "logic",
+      "source_name": "ლოგიკა"
+    },
+    "კოდის ამოცნობა": {
+      "id": "code_recognition",
+      "source_name": "კოდის ამოცნობა"
+    },
+    "ურთულესი": {
+      "id": "complex_puzzle",
+      "source_name": "ურთულესი"
+    },
+    "ურთულესი თავსატეხი": {
+      "id": "complex_puzzle",
+      "source_name": "ურთულესი თავსატეხი"
+    }
+  },
+  "combat_subtypes": {
+    "დუელი": {
+      "id": "duel",
+      "source_name": "დუელი"
+    },
+    "ჩასაფრება": {
+      "id": "ambush",
+      "source_name": "ჩასაფრება"
+    },
+    "ტალღები": {
+      "id": "waves",
+      "source_name": "ტალღები"
+    },
+    "მონეტა": {
+      "id": "coin",
+      "source_name": "მონეტა"
+    },
+    "ბოსი": {
+      "id": "boss",
+      "source_name": "ბოსი"
+    }
+  },
+  "rest_subtypes": {
+    "ჭამა-სმა": {
+      "id": "food_and_drink",
+      "source_name": "ჭამა-სმა"
+    },
+    "დასვენება": {
+      "id": "rest",
+      "source_name": "დასვენება"
+    },
+    "განკურნება": {
+      "id": "healing",
+      "source_name": "განკურნება"
+    },
+    "სამლოცველო": {
+      "id": "healing",
+      "source_name": "სამლოცველო"
+    },
+    "მომზადება": {
+      "id": "preparation",
+      "source_name": "მომზადება"
+    },
+    "საგანძური": {
+      "id": "treasure",
+      "source_name": "საგანძური"
+    },
+    "ბიბლიოთეკა": {
+      "id": "library",
+      "source_name": "ბიბლიოთეკა"
+    }
+  },
+  "exit_subtypes": {
+    "გარეთ ქალაქში": {
+      "id": "outside_city",
+      "source_name": "გარეთ ქალაქში"
+    },
+    "ქალაქის მიწისქვეშეთში": {
+      "id": "city_underneath",
+      "source_name": "ქალაქის მიწისქვეშეთში"
+    },
+    "ზემოთ ციხეში": {
+      "id": "above_in_prison",
+      "source_name": "ზემოთ ციხეში"
+    },
+    "ციხის არენაზე": {
+      "id": "prison_arena",
+      "source_name": "ციხის არენაზე"
+    }
+  },
+  "general_modifiers": {
+    "NPC": {
+      "id": "npc",
+      "source_name": "NPC"
+    },
+    "ილუზია": {
+      "id": "illusion",
+      "source_name": "ილუზია"
+    },
+    "გარიგება": {
+      "id": "deal",
+      "source_name": "გარიგება"
+    }
+  },
+  "environment_modifiers": {
+    "უსაფრთხო გარემო": {
+      "id": "safe_environment",
+      "source_name": "უსაფრთხო გარემო"
+    },
+    "მცირედი საფრთხე": {
+      "id": "minor_hazard",
+      "source_name": "მცირედი საფრთხე"
+    },
+    "სახიფათო გარემო": {
+      "id": "dangerous_environment",
+      "source_name": "სახიფათო გარემო"
+    },
+    "ზედა შესასვლელი": {
+      "id": "overhead_entry",
+      "source_name": "ზედა შესასვლელი"
+    },
+    "სითხე": {
+      "id": "liquid",
+      "source_name": "სითხე"
+    },
+    "იარუსები": {
+      "id": "tiers",
+      "source_name": "იარუსები"
+    },
+    "შეზღუდული სივრცე": {
+      "id": "restricted_space",
+      "source_name": "შეზღუდული სივრცე"
+    },
+    "ანომალია": {
+      "id": "anomaly",
+      "source_name": "ანომალია"
+    }
+  },
+  "trap_modifiers": {
+    "წიკ-წიკ": {
+      "id": "tick_tock",
+      "source_name": "წიკ-წიკ"
+    },
+    "ფარული ტრიგერი": {
+      "id": "hidden_trigger",
+      "source_name": "ფარული ტრიგერი"
+    },
+    "სატყუარა": {
+      "id": "bait",
+      "source_name": "სატყუარა"
+    },
+    "ჯგუფის განცალკევება": {
+      "id": "party_split",
+      "source_name": "ჯგუფის განცალკევება"
+    }
+  },
+  "size_modifiers": {
+    "პატარა": {
+      "id": "small",
+      "source_name": "პატარა"
+    },
+    "საშუალო": {
+      "id": "medium",
+      "source_name": "საშუალო"
+    },
+    "დიდი": {
+      "id": "large",
+      "source_name": "დიდი"
+    }
+  },
+  "door_colors": {
+    "ლურჯი": {
+      "id": "blue",
+      "source_name": "ლურჯი"
+    },
+    "მწვანე": {
+      "id": "green",
+      "source_name": "მწვანე"
+    },
+    "წითელი": {
+      "id": "red",
+      "source_name": "წითელი"
+    }
+  },
+  "magic_states": {
+    "ჩამქრალი": {
+      "id": "dim",
+      "source_name": "ჩამქრალი"
+    },
+    "ანთებული": {
+      "id": "full",
+      "source_name": "ანთებული"
+    },
+    "მოციმციმე": {
+      "id": "flickering",
+      "source_name": "მოციმციმე"
+    }
+  },
+  "difficulties": {
+    "მარტივი": {
+      "id": "easy",
+      "source_name": "მარტივი"
+    },
+    "საშუალო": {
+      "id": "medium",
+      "source_name": "საშუალო"
+    },
+    "რთული": {
+      "id": "hard",
+      "source_name": "რთული"
+    },
+    "ძალიან რთული": {
+      "id": "very_hard",
+      "source_name": "ძალიან რთული"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-24T04:47:05.266095+00:00",
+  "status": "ok",
+  "exports": [
+    {
+      "source": "/workspaces/labyrinth-engine/sources/raw/MEGA DUNGEON.docx",
+      "markdown": "/workspaces/labyrinth-engine/data/normalized/mega_dungeon.md",
+      "json": "/workspaces/labyrinth-engine/data/normalized/mega_dungeon.json",
+      "sha256": "9c9bcda57dbc21a69e4cf1e5aa4995983374fa9b6488951cc97004d8e95ecfcb",
+      "paragraph_count": 117,
+      "style_counts": {
+        "Heading1": 3,
+        "Normal": 99,
+        "ListParagraph": 15
+      },
+      "validation": {
+        "missing_from_markdown": [],
+        "missing_from_json": [],
+        "status": "ok"
+      }
+    },
+    {
+      "source": "/workspaces/labyrinth-engine/sources/raw/Room_options.docx",
+      "markdown": "/workspaces/labyrinth-engine/data/normalized/room_options.md",
+      "json": "/workspaces/labyrinth-engine/data/normalized/room_options.json",
+      "sha256": "a2439242fbffe4863ea8e64b12b9c16d6255fcece5ca5d9d3bda25d3d1128087",
+      "paragraph_count": 794,
+      "style_counts": {
+        "Normal": 793,
+        "Heading1": 1
+      },
+      "validation": {
+        "missing_from_markdown": [],
+        "missing_from_json": [],
+        "status": "ok"
+      }
+    }
+  ],
+  "errors": []
+}

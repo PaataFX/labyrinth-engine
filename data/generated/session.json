@@ -1,0 +1,92 @@
+{
+  "schema": "labyrinth.session_state.v1",
+  "sector_id": "sector-0001",
+  "party_size": 4,
+  "current_room_id": "room-0001-0002",
+  "rooms": {
+    "room-0001-0001": {
+      "status": "cleared",
+      "rear_door_locked": false,
+      "parallel_doors_locked": false,
+      "entered_through": "rear",
+      "completion_count": 1
+    },
+    "room-0001-0002": {
+      "status": "unvisited",
+      "rear_door_locked": false,
+      "parallel_doors_locked": false,
+      "entered_through": null,
+      "completion_count": 0
+    },
+    "room-0001-0003": {
+      "status": "unvisited",
+      "rear_door_locked": false,
+      "parallel_doors_locked": false,
+      "entered_through": null,
+      "completion_count": 0
+    },
+    "room-0001-0004": {
+      "status": "unvisited",
+      "rear_door_locked": false,
+      "parallel_doors_locked": false,
+      "entered_through": null,
+      "completion_count": 0
+    },
+    "room-0001-0005": {
+      "status": "unvisited",
+      "rear_door_locked": false,
+      "parallel_doors_locked": false,
+      "entered_through": null,
+      "completion_count": 0
+    },
+    "room-0001-0006": {
+      "status": "unvisited",
+      "rear_door_locked": false,
+      "parallel_doors_locked": false,
+      "entered_through": null,
+      "completion_count": 0
+    },
+    "room-0001-0007": {
+      "status": "unvisited",
+      "rear_door_locked": false,
+      "parallel_doors_locked": false,
+      "entered_through": null,
+      "completion_count": 0
+    },
+    "room-0001-0008": {
+      "status": "unvisited",
+      "rear_door_locked": false,
+      "parallel_doors_locked": false,
+      "entered_through": null,
+      "completion_count": 0
+    },
+    "room-0001-0009": {
+      "status": "unvisited",
+      "rear_door_locked": false,
+      "parallel_doors_locked": false,
+      "entered_through": null,
+      "completion_count": 0
+    },
+    "room-0001-0010": {
+      "status": "unvisited",
+      "rear_door_locked": false,
+      "parallel_doors_locked": false,
+      "entered_through": null,
+      "completion_count": 0
+    },
+    "room-0001-0011": {
+      "status": "unvisited",
+      "rear_door_locked": false,
+      "parallel_doors_locked": false,
+      "entered_through": null,
+      "completion_count": 0
+    },
+    "room-0001-0012": {
+      "status": "unvisited",
+      "rear_door_locked": false,
+      "parallel_doors_locked": false,
+      "entered_through": null,
+      "completion_count": 0
+    }
+  }
+}

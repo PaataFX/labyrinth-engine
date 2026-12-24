@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Labyrinth Engine — DM Table</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Labyrinth Engine</h1>
+        <p id="sector-name">Loading sector...</p>
+      </div>
+      <div class="top-actions">
+        <button id="player-view-toggle" type="button">Player View</button>
+        <button id="reset-session" type="button" class="secondary">Reset Session</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="map-panel" aria-label="Sector map">
+        <div class="map-toolbar">
+          <span id="map-status">Sector map</span>
+          <label>
+            Room
+            <select id="room-select"></select>
+          </label>
+        </div>
+        <svg id="sector-map" viewBox="0 0 1000 650" role="img" aria-label="Labyrinth room graph">
+          <g id="edges-layer"></g>
+          <g id="rooms-layer"></g>
+        </svg>
+        <div id="player-reveal" class="player-reveal" hidden></div>
+      </section>
+
+      <aside class="dm-panel" id="dm-panel">
+        <section class="panel-section">
+          <h2 id="detail-title">No room selected</h2>
+          <div id="room-preview" class="room-preview"></div>
+          <div id="room-details" class="details"></div>
+        </section>
+
+        <section class="panel-section">
+          <h3>DM Controls</h3>
+          <div id="dm-controls" class="button-grid">
+            <button id="enter-room" type="button">Enter</button>
+            <button id="complete-room" type="button">Complete</button>
+            <button id="leave-same" type="button">Leave through same door</button>
+          </div>
+
+          <label for="exit-target">Forward exit</label>
+          <div class="button-grid">
+            <select id="exit-target"></select>
+            <button id="leave-forward" type="button">Move party forward</button>
+          </div>
+        </section>
+
+        <section class="panel-section">
+          <h3>Reveal</h3>
+          <button id="reveal-room" type="button" class="secondary">Reveal selected room to shared view</button>
+          <button id="hide-details" type="button" class="secondary">Hide shared room details</button>
+        </section>
+      </aside>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

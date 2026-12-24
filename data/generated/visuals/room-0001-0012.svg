@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+  <style>
+    .form-layer { fill: none; stroke: #000; stroke-width: 18; }
+    .symbol-layer { fill: none; stroke: #000; stroke-width: 18; 
+      opacity: 0.7; }
+
+  </style>
+</defs>
+<g class="form-layer">
+<path d="M78 464V256C78 158 158 78 256 78s178 80 178 178v208H78z"/>
+</g>
+<g class="symbol-layer">
+<circle cx="256" cy="256" r="150"/><circle cx="256" cy="256" r="118"/><path d="M256 170v172M210 210h92M210 302h92"/>
+<path d="M196 82h120l-18 98 74 74-36 36-74-74-74 74-36-36 74-74z"/><path d="M256 266v148M210 414h92"/>
+<circle cx="256" cy="256" r="158"/><path d="M256 98v316M98 256h316"/>
+</g>
+</svg>

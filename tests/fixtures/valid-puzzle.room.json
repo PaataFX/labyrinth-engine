@@ -1,0 +1,15 @@
+{
+  "id": "room-puzzle-001",
+  "main_type": "puzzle",
+  "subtypes": ["logic"],
+  "modifiers": ["safe_environment", "npc"],
+  "size": "medium",
+  "exit_count": 2,
+  "door": {
+    "shape": "stone",
+    "symbol": "puzzle",
+    "back_color": "blue",
+    "symbol_brightness": "dim",
+    "other_symbols": ["logic", "safe_environment"]
+  }
+}

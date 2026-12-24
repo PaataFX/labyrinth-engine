@@ -1,0 +1,15 @@
+{
+  "id": "room-rest-invalid",
+  "main_type": "rest",
+  "subtypes": ["healing"],
+  "modifiers": ["dangerous_environment", "ambush"],
+  "size": "medium",
+  "exit_count": 1,
+  "door": {
+    "shape": "wood",
+    "symbol": "rest",
+    "back_color": "blue",
+    "symbol_brightness": "dim",
+    "other_symbols": ["healing", "dangerous_environment", "ambush"]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "room-corridor-001",
+  "main_type": "corridor",
+  "subtypes": [],
+  "modifiers": ["restricted_space"],
+  "size": "large",
+  "exit_count": 4,
+  "door": {
+    "shape": "stone",
+    "symbol": "corridor",
+    "back_color": "blue",
+    "symbol_brightness": "dim",
+    "other_symbols": ["restricted_space"]
+  }
+}

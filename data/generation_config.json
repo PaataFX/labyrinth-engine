@@ -1,0 +1,96 @@
+{
+  "schema": "labyrinth.generation_config.v1",
+  "random": {
+    "seed": null,
+    "avoid_immediate_repeat": true
+  },
+  "main_types": {
+    "puzzle": 25,
+    "combat": 30,
+    "rest": 15,
+    "corridor": 20,
+    "exit": 1
+  },
+  "subtypes": {
+    "puzzle": {
+      "mechanism": 35,
+      "logic": 30,
+      "code_recognition": 25,
+      "complex_puzzle": 1
+    },
+    "combat": {
+      "duel": 25,
+      "ambush": 20,
+      "waves": 20,
+      "coin": 15,
+      "boss": 5
+    },
+    "rest": {
+      "food_and_drink": 20,
+      "rest": 25,
+      "healing": 20,
+      "preparation": 15,
+      "treasure": 10,
+      "library": 10
+    }
+  },
+  "exits": {
+    "normal_min": 0,
+    "normal_max": 2,
+    "corridor": [3, 4],
+    "normal_weights": {
+      "0": 10,
+      "1": 75,
+      "2": 15
+    }
+  },
+  "modifiers": {
+    "none": 55,
+    "npc": 12,
+    "illusion": 8,
+    "deal": 10,
+    "environment": 12,
+    "trap": 3
+  },
+  "environments": {
+    "safe_environment": 45,
+    "minor_hazard": 25,
+    "dangerous_environment": 12,
+    "overhead_entry": 4,
+    "liquid": 4,
+    "tiers": 4,
+    "restricted_space": 4,
+    "anomaly": 2
+  },
+  "traps": {
+    "tick_tock": 25,
+    "hidden_trigger": 30,
+    "bait": 25,
+    "party_split": 20
+  },
+  "sizes": {
+    "small": 25,
+    "medium": 60,
+    "large": 15
+  },
+  "door_colors": {
+    "blue": 80,
+    "green": 10,
+    "red": 10
+  },
+  "brightness": {
+    "dim": 90,
+    "full": 7,
+    "flickering": 3
+  },
+  "difficulties": {
+    "easy": 25,
+    "medium": 45,
+    "hard": 22,
+    "very_hard": 8
+  },
+  "sector": {
+    "default_room_count": 8,
+    "extra_edge_probability": 0.15
+  }
+}

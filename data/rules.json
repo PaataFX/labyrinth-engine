@@ -1,0 +1,77 @@
+{
+  "schema": "labyrinth.rules.v1",
+  "main_types": [
+    "puzzle",
+    "combat",
+    "rest",
+    "corridor",
+    "exit"
+  ],
+  "subtypes": {
+    "puzzle": ["mechanism", "logic", "code_recognition", "complex_puzzle"],
+    "combat": ["duel", "ambush", "waves", "coin", "boss"],
+    "rest": ["food_and_drink", "rest", "healing", "preparation", "treasure", "library"],
+    "exit": ["outside_city", "city_underneath", "above_in_prison", "prison_arena"]
+  },
+  "general_modifiers": ["npc", "illusion", "deal"],
+  "environment_modifiers": [
+    "safe_environment",
+    "minor_hazard",
+    "dangerous_environment",
+    "overhead_entry",
+    "liquid",
+    "tiers",
+    "restricted_space",
+    "anomaly"
+  ],
+  "trap_modifiers": ["tick_tock", "hidden_trigger", "bait", "party_split"],
+  "size_modifiers": ["small", "medium", "large"],
+  "door_colors": ["blue", "green", "red"],
+  "magic_states": ["dim", "full", "flickering"],
+  "difficulties": ["easy", "medium", "hard", "very_hard"],
+  "size_bounds_metres": {
+    "small": {"min": 0, "max": 64, "inclusive_max": true},
+    "medium": {"min": 64, "max": 180, "exclusive_min": true, "inclusive_max": true},
+    "large": {"min": 180, "exclusive_min": true}
+  },
+  "rest_blacklist": [
+    "minor_hazard",
+    "dangerous_environment",
+    "ambush",
+    "waves",
+    "boss",
+    "duel",
+    "coin",
+    "tick_tock",
+    "hidden_trigger",
+    "bait",
+    "party_split",
+    "anomaly",
+    "illusion",
+    "overhead_entry"
+  ],
+  "corridor_blacklist": [
+    "boss",
+    "duel",
+    "waves",
+    "ambush",
+    "coin",
+    "tick_tock",
+    "party_split",
+    "food_and_drink",
+    "rest",
+    "healing",
+    "preparation",
+    "treasure",
+    "library"
+  ],
+  "puzzle_blacklist": ["duel", "ambush", "waves", "coin", "boss"],
+  "environment_mutual_blockers": [
+    ["safe_environment", "minor_hazard"],
+    ["safe_environment", "dangerous_environment"],
+    ["minor_hazard", "dangerous_environment"]
+  ],
+  "size_mutual_blockers": [["small", "medium"], ["small", "large"], ["medium", "large"]],
+  "boss_blocks": ["duel", "ambush", "waves", "coin"],
+  "duel_blocks": ["ambush", "waves", "coin", "boss", "food_and_drink", "rest", "healing", "preparation", "treasure", "library"]
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Labyrinth Visual Assets</title>
+  <style>
+    body { margin: 24px; font-family: system-ui, sans-serif; }
+    section { margin-bottom: 32px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, 150px); gap: 16px; }
+    .asset { border: 1px solid #aaa; padding: 8px; text-align: center; min-height: 150px; }
+    .asset img { width: 128px; height: 128px; }
+  </style>
+</head>
+<body>
+  <h1>Labyrinth Visual Assets</h1>
+  <div id="app">Loading...</div>
+  <script type="module">
+    const manifest = await fetch("./manifest.json").then(r => r.json());
+    const app = document.querySelector("#app");
+      app.replaceChildren();
+    for (const group of ["forms", "main_symbols", "subtypes", "modifiers"]) {
+      const section = document.createElement("section");
+      section.innerHTML = `<h2>${group.replace("_", " ")}</h2><div class="grid"></div>`;
+      const grid = section.querySelector(".grid");
+      for (const asset of manifest[group]) {
+        const card = document.createElement("div");
+        card.className = "asset";
+        card.innerHTML = `<img src="${asset.file}" alt="${asset.name}"><div>${asset.name}</div>`;
+        grid.append(card);
+      }
+      app.append(section);
+    }
+  </script>
+</body>
+</html>
