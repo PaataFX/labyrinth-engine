@@ -22,16 +22,27 @@
       <section class="map-panel" aria-label="Sector map">
         <div class="map-toolbar">
           <span id="map-status">Sector map</span>
-          <label>
-            Room
-            <select id="room-select"></select>
-          </label>
+          <div class="map-actions">
+            <label>
+              Room
+              <select id="room-select"></select>
+            </label>
+            <button id="zoom-out" type="button" class="map-icon" title="Zoom out">−</button>
+            <button id="zoom-in" type="button" class="map-icon" title="Zoom in">+</button>
+            <button id="zoom-fit" type="button" class="map-icon" title="Fit map">Fit</button>
+          </div>
         </div>
         <svg id="sector-map" viewBox="0 0 1000 650" role="img" aria-label="Labyrinth room graph">
           <g id="edges-layer"></g>
           <g id="rooms-layer"></g>
         </svg>
         <div id="player-reveal" class="player-reveal" hidden></div>
+        <div class="map-legend" aria-label="Map legend">
+          <span><i class="legend-current"></i> Current</span>
+          <span><i class="legend-cleared"></i> Cleared</span>
+          <span><i class="legend-reset"></i> Reset</span>
+          <span><i class="legend-locked"></i> Locked</span>
+        </div>
       </section>
 
       <aside class="dm-panel" id="dm-panel">

@@ -444,57 +444,57 @@
       ],
       "edges": [
         {
-          "from": "room-0001-0004",
-          "to": "room-0001-0006",
+          "from": "room-0001-0006",
+          "to": "room-0001-0010",
           "bidirectional": true
         },
         {
-          "from": "room-0001-0004",
+          "from": "room-0001-0006",
           "to": "room-0001-0008",
           "bidirectional": true
         },
         {
-          "from": "room-0001-0004",
-          "to": "room-0001-0010",
-          "bidirectional": true
-        },
-        {
-          "from": "room-0001-0004",
-          "to": "room-0001-0002",
-          "bidirectional": true
-        },
-        {
-          "from": "room-0001-0008",
-          "to": "room-0001-0010",
-          "bidirectional": true
-        },
-        {
-          "from": "room-0001-0008",
-          "to": "room-0001-0006",
-          "bidirectional": true
-        },
-        {
-          "from": "room-0001-0008",
-          "to": "room-0001-0003",
+          "from": "room-0001-0006",
+          "to": "room-0001-0004",
           "bidirectional": true
         },
         {
           "from": "room-0001-0006",
-          "to": "room-0001-0010",
-          "bidirectional": true
-        },
-        {
-          "from": "room-0001-0006",
-          "to": "room-0001-0007",
-          "bidirectional": true
-        },
-        {
-          "from": "room-0001-0010",
           "to": "room-0001-0009",
           "bidirectional": true
         },
         {
-          "from": "room-0001-0011",
+          "from": "room-0001-0008",
+          "to": "room-0001-0010",
+          "bidirectional": true
+        },
+        {
+          "from": "room-0001-0008",
+          "to": "room-0001-0004",
+          "bidirectional": true
+        },
+        {
+          "from": "room-0001-0008",
+          "to": "room-0001-0002",
+          "bidirectional": true
+        },
+        {
+          "from": "room-0001-0010",
+          "to": "room-0001-0004",
+          "bidirectional": true
+        },
+        {
+          "from": "room-0001-0010",
+          "to": "room-0001-0011",
+          "bidirectional": true
+        },
+        {
+          "from": "room-0001-0007",
+          "to": "room-0001-0004",
+          "bidirectional": true
+        },
+        {
+          "from": "room-0001-0003",
           "to": "room-0001-0001",
           "bidirectional": true
         }

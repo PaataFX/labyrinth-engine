@@ -16,6 +16,7 @@ let selectedRoomId = null;
 let playerView = false;
 let revealedRoomId = null;
 let session = null;
+let mapZoom = 1;
 
 async function loadSector() {
   const response = await fetch(SECTOR_URL);
@@ -82,25 +83,49 @@ function neighbors(roomId) {
 }
 
 function layoutRooms() {
-  const count = sector.rooms.length;
   const positions = new Map();
-  const centerX = 500;
-  const centerY = 325;
-  const ringLimit = 6;
-  for (let index = 0; index < count; index++) {
-    if (index === 0) {
-      positions.set(sector.rooms[index].id, { x: centerX, y: centerY });
-      continue;
+  const roomIds = sector.rooms.map((room) => room.id);
+  const adjacency = new Map(roomIds.map((id) => [id, []]));
+  for (const edge of sector.edges) {
+    adjacency.get(edge.from)?.push(edge.to);
+    if (edge.bidirectional) adjacency.get(edge.to)?.push(edge.from);
+  }
+
+  const start = session.current_room_id || roomIds[0];
+  const depth = new Map([[start, 0]]);
+  const queue = [start];
+  while (queue.length) {
+    const roomId = queue.shift();
+    for (const neighbor of adjacency.get(roomId) || []) {
+      if (!depth.has(neighbor)) {
+        depth.set(neighbor, depth.get(roomId) + 1);
+        queue.push(neighbor);
+      }
     }
-    const ringIndex = index - 1;
-    const ring = 1 + Math.floor(ringIndex / ringLimit);
-    const inRing = ringIndex % ringLimit;
-    const ringCount = Math.max(ringLimit, ringLimit * ring);
-    const angle = (Math.PI * 2 * inRing) / ringCount - Math.PI / 2;
-    const radius = ring * 155;
-    positions.set(sector.rooms[index].id, {
-      x: centerX + Math.cos(angle) * radius,
-      y: centerY + Math.sin(angle) * radius,
+  }
+  for (const roomId of roomIds) {
+    if (!depth.has(roomId)) depth.set(roomId, 0);
+  }
+
+  const levels = new Map();
+  for (const [roomId, roomDepth] of depth) {
+    if (!levels.has(roomDepth)) levels.set(roomDepth, []);
+    levels.get(roomDepth).push(roomId);
+  }
+
+  const maxDepth = Math.max(...levels.keys());
+  const viewWidth = 1000;
+  const viewHeight = 650;
+  for (let roomDepth = 0; roomDepth <= maxDepth; roomDepth++) {
+    const level = levels.get(roomDepth) || [];
+    const x = level.length === 1
+      ? viewWidth / 2
+      : 100 + (roomDepth / Math.max(1, maxDepth)) * (viewWidth - 200);
+    level.forEach((roomId, index) => {
+      const y = level.length === 1
+        ? viewHeight / 2
+        : 90 + ((index + 1) * (viewHeight - 180)) / (level.length + 1);
+      positions.set(roomId, { x, y });
     });
   }
   return positions;
@@ -141,8 +166,17 @@ function renderMap() {
     group.dataset.roomId = room.id;
     group.innerHTML = `
       <circle r="58"></circle>
-      <text class="node-label" y="-5">${playerView && state.status === "unvisited" ? "unknown" : room.main_type}</text>
-      <text class="node-sublabel" y="20">${state.status}</text>
+      <image
+        href="${VISUAL_URL}/${room.id}.svg"
+        x="-42"
+        y="-42"
+        width="84"
+        height="84"
+        preserveAspectRatio="xMidYMid meet"
+        style="filter: invert(1) brightness(1.45); pointer-events:none"
+      ></image>
+      <text class="node-label" y="48">${playerView && state.status === "unvisited" ? "unknown" : room.main_type}</text>
+      <text class="node-sublabel" y="64">${state.status} · ${room.exit_count} exits</text>
     `;
     group.addEventListener("click", () => selectRoom(room.id));
     roomsLayer.append(group);
@@ -226,6 +260,15 @@ function leaveForward() {
   selectRoom(target);
 }
 
+function setMapZoom(nextZoom) {
+  mapZoom = Math.max(0.65, Math.min(1.8, nextZoom));
+  const width = 1000 / mapZoom;
+  const height = 650 / mapZoom;
+  const x = (1000 - width) / 2;
+  const y = (650 - height) / 2;
+  $("#sector-map").setAttribute("viewBox", `${x} ${y} ${width} ${height}`);
+}
+
 $("#enter-room").addEventListener("click", enterSelected);
 $("#complete-room").addEventListener("click", completeSelected);
 $("#leave-same").addEventListener("click", leaveSameDoor);
@@ -257,6 +300,9 @@ $("#reset-session").addEventListener("click", () => {
   renderMap();
   selectRoom(sector.rooms[0].id);
 });
+$("#zoom-in").addEventListener("click", () => setMapZoom(mapZoom + 0.15));
+$("#zoom-out").addEventListener("click", () => setMapZoom(mapZoom - 0.15));
+$("#zoom-fit").addEventListener("click", () => setMapZoom(1));
 
 loadSector().catch((error) => {
   $("#detail-title").textContent = "Unable to load sector";
